@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Raw MIT-BIH downloads (large, re-downloadable)
+backend/data/raw/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.apk
+
+# Secrets
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Downloaded ECG signals
+backend/data/signals/

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+wfdb
+matplotlib
+pytest
+numpy
+scipy
+torch
+httpx

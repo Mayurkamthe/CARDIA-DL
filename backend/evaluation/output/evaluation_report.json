@@ -1,0 +1,65 @@
+{
+  "generatedAtUtc": "2026-12-04T15:11:15.597354+00:00",
+  "recordsExpected": 44,
+  "recordsEvaluated": 44,
+  "totalBeats": 100733,
+  "regexVerification": {
+    "checkedPatterns": [
+      "SINGLE_PVC",
+      "COUPLET",
+      "RUN"
+    ],
+    "mismatches": 0,
+    "status": "passed",
+    "details": []
+  },
+  "rhythmAnnotationCoverage": {
+    "recordsWithAnnotationsChecked": 44,
+    "recordsExpected": 44,
+    "labelsFound": [
+      "(B",
+      "(T",
+      "(VT"
+    ],
+    "status": "complete",
+    "note": null
+  },
+  "rhythmEpisodeMetrics": {
+    "BIGEMINY": {
+      "tp": 211,
+      "fp": 71,
+      "fn": 1,
+      "groundTruthEpisodes": 212,
+      "sensitivity": 0.9952830188679245,
+      "precision": 0.74822695035461
+    },
+    "TRIGEMINY": {
+      "tp": 83,
+      "fp": 47,
+      "fn": 0,
+      "groundTruthEpisodes": 83,
+      "sensitivity": 1.0,
+      "precision": 0.6384615384615384
+    },
+    "RUN": {
+      "tp": 58,
+      "fp": 5,
+      "fn": 2,
+      "groundTruthEpisodes": 60,
+      "sensitivity": 0.9666666666666667,
+      "precision": 0.9206349206349206
+    }
+  },
+  "runtime": {
+    "unit": "milliseconds",
+    "repetitionsPerRecord": 7,
+    "minimumMs": 36.9553999917116,
+    "maximumMs": 96.37300000758842,
+    "meanMs": 60.95469772844808,
+    "linearFit": {
+      "slopeMsPerBeat": 0.029306884103355926,
+      "interceptMs": -6.140083098446297,
+      "rSquared": 0.8404977713303747
+    }
+  }
+}
